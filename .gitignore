@@ -3,6 +3,7 @@
 .DS_Store
 .\wezterm
 /fish/fish_variables
+/lazygit/state.yml.lock
 /nvim/lazyvim.json
 /ouch.yazi-fork/
 /zsh/fzf.zsh.zwc
