@@ -275,9 +275,9 @@
     # bindsym $mod+x exec wlogout
     bindsym $mod+x exec wlogout -b 2 -c 2 -r 0 -m 2  --margin-top 400 --margin-bottom 400 --margin-left 600 --margin-right 600
     bindsym $mod+Shift+x exec systemctl poweroff
+    bindsym $mod+Shift+r exec systemctl reboot
 
     # reload config
-    bindsym $mod+Shift+r     exec notify-send -t 2500 -i "preferences-system" "Sway" "config reloaded" && swaymsg reload
     bindsym $mod+r           exec notify-send -t 2500 -i "preferences-system" "Sway" "config reloaded" && swaymsg reload
 
     default_orientation horizontal
