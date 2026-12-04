@@ -111,19 +111,20 @@
 
 #-------------------------------------------------
 #gaps
-    gaps inner 10
-    gaps outer 10
+    gaps inner 0
+    gaps outer 0
+    smart_borders on
 
-    workspace 1 gaps inner 0
-    workspace 2 gaps outer 10
-    workspace 3 gaps inner 10
-    workspace 4 gaps inner 10
-    workspace 5 gaps inner 10
-    workspace 6 gaps inner 10
-    workspace 7 gaps inner 10
-    workspace 8 gaps outer 10
-    workspace 9 gaps outer 10
-    workspace 0 gaps outer 10
+    # workspace 1 gaps inner 0
+    # workspace 2 gaps outer 0
+    # workspace 3 gaps inner 0
+    # workspace 4 gaps inner 0
+    # workspace 5 gaps inner 0
+    # workspace 6 gaps inner 0
+    # workspace 7 gaps inner 0
+    # workspace 8 gaps outer 0
+    # workspace 9 gaps outer 0
+    # workspace 0 gaps outer 0
 
     bindsym $mod+F1 gaps inner current set 0; gaps outer current set 0
     bindsym $mod+F2 gaps inner current set 10; gaps outer current set 10
@@ -139,7 +140,7 @@
     # subl / keepassxc / seafile-applet / gnome-disks are moved to the
     # scratchpad once, at login, by ~/.config/sway/scratchpad-startup.sh
     # (a bare `for_window ... move scratchpad` re-fires on every title change).
-    for_window [app_id="floating-term"] floating enable, resize set 200 200, move scratchpad
+    for_window [app_id="floating-term"] floating enable, resize set 1500 500, move scratchpad
 
     #scratchpad toggle maps
     bindsym $mod+Shift+g     [app_id="org.gnome.DiskUtility"] scratchpad show, move position center
@@ -147,7 +148,7 @@
     bindsym $mod+g           [app_id="sublime_text"] scratchpad show, move position center
     bindsym $mod+p           [app_id="com.seafile.seafile-applet"] scratchpad show, move position center
     bindsym $mod+grave       [app_id="org.keepassxc.KeePassXC"]  scratchpad show, move position center
-    bindsym F12              [app_id="floating-term"] scratchpad show, move position center
+    bindsym F12              [app_id="floating-term"] scratchpad show, resize set 1000 800, move position center
 
 #-------------------------------------------------
 #key bindings to launch applications
@@ -227,7 +228,7 @@
     exec brave
     exec thunderbird
     # exec gtk-launch brave-fmpnliohjhemenmnlpbfagaolkdacoja-Default
-    exec kitty --class floating-term -e tmux new-session -A -s scratchpad
+    exec kitty -o remember_window_size=no -o initial_window_width=1500 -o initial_window_height=500 --class floating-term -e tmux new-session -A -s scratchpad
     exec kitty --class ws1term -e env -u TMUX sh -c 'exec tmux new-session -A -s WORKSPACE1'
     exec nm-applet
     exec obsidian
@@ -275,10 +276,11 @@
     # bindsym $mod+x exec wlogout
     bindsym $mod+x exec wlogout -b 2 -c 2 -r 0 -m 2  --margin-top 400 --margin-bottom 400 --margin-left 600 --margin-right 600
     bindsym $mod+Shift+x exec systemctl poweroff
-    bindsym $mod+Shift+r exec systemctl reboot
+    # bindsym $mod+Shift+r exec systemctl reboot
 
     # reload config
     bindsym $mod+r           exec notify-send -t 2500 -i "preferences-system" "Sway" "config reloaded" && swaymsg reload
+    bindsym $mod+Shift+r     exec notify-send -t 2500 -i "preferences-system" "Sway" "config reloaded" && swaymsg reload
 
     default_orientation horizontal
 
@@ -359,6 +361,7 @@
     # focus
     focus_on_window_activation focus
     for_window [app_id="brave-browser"] focus
+    for_window [app_id="chromium"] focus
     for_window [app_id="doublecmd"] focus
     for_window [class="KeePassXC"] focus
     for_window [app_id="org.gnome.DiskUtility"] focus
