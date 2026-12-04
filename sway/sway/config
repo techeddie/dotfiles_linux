@@ -150,8 +150,10 @@
     bindsym $mod+grave       [app_id="org.keepassxc.KeePassXC"]  scratchpad show, move position center
     bindsym F12              [app_id="floating-term"] scratchpad show, resize set 1000 800, move position center
 
+
 #-------------------------------------------------
 #key bindings to launch applications
+    bindsym $alt+F12                exec kitty --class floating-term
     bindsym $alt+Shift+p            exec pkill -SIGUSR1 -x waybar
     bindsym $mod+$alt+Ctrl+f        exec fsearch
     bindsym $mod+$alt+ctrl+c        exec swaymsg -q '[app_id=chromium] focus' 2>/dev/null || chromium
