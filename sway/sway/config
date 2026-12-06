@@ -140,7 +140,7 @@
     # subl / keepassxc / seafile-applet / gnome-disks are moved to the
     # scratchpad once, at login, by ~/.config/sway/scratchpad-startup.sh
     # (a bare `for_window ... move scratchpad` re-fires on every title change).
-    for_window [app_id="floating-term"] floating enable, resize set 1500 500, move scratchpad
+    for_window [app_id="floating-term"] floating enable, resize set 1700 800, move scratchpad
 
     #scratchpad toggle maps
     bindsym $mod+Shift+g     [app_id="org.gnome.DiskUtility"] scratchpad show, move position center
@@ -148,7 +148,7 @@
     bindsym $mod+g           [app_id="sublime_text"] scratchpad show, move position center
     bindsym $mod+p           [app_id="com.seafile.seafile-applet"] scratchpad show, move position center
     bindsym $mod+grave       [app_id="org.keepassxc.KeePassXC"]  scratchpad show, move position center
-    bindsym F12              [app_id="floating-term"] scratchpad show, resize set 1000 800, move position center
+    bindsym F12              [app_id="floating-term"] scratchpad show, move position center
 
 
 #-------------------------------------------------
@@ -169,8 +169,8 @@
     bindsym $mod+F8                 exec sh ~/scripts/restic/restic_runBackupS3.sh
     bindsym $mod+F9                 exec sh ~/scripts/restic/restic_ALL.sh
     bindsym $mod+Return             exec $term
-    bindsym $mod+Shift+F11          exec $term --class sp-backup.root -e doas bash /home/eddie/scripts/btrfs/root_btrfs/backup.root.sh
-    bindsym $mod+Shift+F12          exec $term --class sp-backup.home -e doas bash /home/eddie/scripts/btrfs/home_btrfs/backup.home_auto.sh
+    bindsym $mod+Shift+F11          exec $term --class sp-backup.root -e doas bash /home/eddie/scripts/btrfs/backup.root.sh
+    bindsym $mod+Shift+F12          exec $term --class sp-backup.home -e doas bash /home/eddie/scripts/btrfs/backup.home_auto.sh
     bindsym $mod+Shift+b            exec blueman-manager
     bindsym $mod+Shift+c            exec swaymsg -q '[app_id="brave-fmpnliohjhemenmnlpbfagaolkdacoja-Default"] focus' 2>/dev/null || /opt/brave-bin/brave --profile-directory=Default --app-id=fmpnliohjhemenmnlpbfagaolkdacoja
     bindsym $mod+Shift+l            exec ledger-live-desktop
