@@ -173,6 +173,7 @@
     bindsym $mod+Shift+F12          exec $term --class sp-backup.home -e doas bash /home/eddie/scripts/btrfs/backup.home_auto.sh
     bindsym $mod+Shift+b            exec blueman-manager
     bindsym $mod+Shift+c            exec swaymsg -q '[app_id="brave-fmpnliohjhemenmnlpbfagaolkdacoja-Default"] focus' 2>/dev/null || /opt/brave-bin/brave --profile-directory=Default --app-id=fmpnliohjhemenmnlpbfagaolkdacoja
+    bindsym $mod+Shift+a            exec swaymsg -q '[app_id="brave-pelafplkhekpnilnlopgjplckpenlmji-Default"] focus' 2>/dev/null || /opt/brave-bin/brave --profile-directory=Default --app-id=pelafplkhekpnilnlopgjplckpenlmji
     bindsym $mod+Shift+l            exec ledger-live-desktop
     bindsym $mod+Shift+p            exec kitty -e pacseek
     bindsym $mod+Shift+u            exec sh ~/scripts/runRemoveUSB.sh
@@ -386,6 +387,7 @@
     assign [app_id="Wfica"] $workspace8
     assign [app_id="brave-browser"] $workspace2
     assign [app_id="brave-fmpnliohjhemenmnlpbfagaolkdacoja-Default"] $workspace5
+    assign [app_id="brave-pelafplkhekpnilnlopgjplckpenlmji-Default"] $workspace7
     assign [app_id="chromium"] $workspace6
     assign [app_id="org.mozilla.Thunderbird"] $workspace10
     assign [app_id="firefox"] $workspace5
