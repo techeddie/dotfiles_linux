@@ -232,7 +232,7 @@
     exec brave
     exec thunderbird
     # exec gtk-launch brave-fmpnliohjhemenmnlpbfagaolkdacoja-Default
-    exec kitty -o remember_window_size=no -o initial_window_width=1500 -o initial_window_height=500 --class floating-term -e tmux new-session -A -s scratchpad
+    exec kitty -o remember_window_size=no -o initial_window_width=1500 -o initial_window_height=500 --class floating-term -e tmux new-session -A -s SCRATCHPAD
     exec kitty --class ws1term -e env -u TMUX sh -c 'exec tmux new-session -A -s WORKSPACE1'
     exec nm-applet
     exec obsidian
