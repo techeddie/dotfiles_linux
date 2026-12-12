@@ -55,7 +55,7 @@ return {
 				file("lc", "\u{f120}  Linux Commands", "~/Nextcloud/LINUX/LINUX_COMMANDS.sh"),
 				file("lfc", "\u{f07b}  Lf Config", "~/.config/lf/lfrc"),
 				{ type = "padding", val = 1 },
-				file("oh", "\u{f07b}  Obsidian Home", "~/opt/OBSIDIAN-T490_FS01/Home.md"),
+				file("oh", "\u{f07b}  Obsidian Home", "~/opt/OBSIDIAN-T490_FS01/HOME.md"),
 				file("os", "\u{f013}  Obsidian Shortcuts", "~/opt/OBSIDIAN-T490_FS01/_readme/SHORTCUTS TO LEARN.md"),
 				file("rb", "\u{f021}  Restic Backup Script", "~/scripts/restic_runBackup.sh"),
 				file("tc", "\u{f2d0}  Tmux Config", "~/.tmux.conf"),
