@@ -110,7 +110,7 @@
     exec_always awww img ~/Pictures/WALLPAPER_FS01/HYPRLAND/shaded_landscape.png --outputs $thirdMonitor
 
 #-------------------------------------------------
-#gaps
+#gaps and scratchpad
     gaps inner 0
     gaps outer 0
     smart_borders on
@@ -156,7 +156,6 @@
     bindsym $alt+F12                exec kitty --class floating-term
     bindsym $alt+Shift+p            exec pkill -SIGUSR1 -x waybar
     bindsym $mod+$alt+Ctrl+f        exec fsearch
-    bindsym $mod+$alt+ctrl+c        exec swaymsg -q '[app_id=chromium] focus' 2>/dev/null || chromium
     bindsym $mod+$alt+ctrl+l        exec swaymsg -q '[app_id=ledger-wallet] focus' 2>/dev/null || ledger-wallet
     bindsym $mod+$alt+ctrl+m        exec swaymsg -q '[app_id=mpv] focus' 2>/dev/null || mpv --player-operation-mode=pseudo-gui
     bindsym $mod+$alt+ctrl+t        exec swaymsg -q '[app_id=org.telegram.desktop] focus' 2>/dev/null || telegram-desktop
@@ -293,6 +292,8 @@
     bindsym $mod+Right focus right
     bindsym $mod+Down focus down
     bindsym $mod+Up focus up
+    bindsym $mod+Tab focus left
+
 
     bindsym $mod+s layout stacking
     bindsym $mod+Shift+t layout tabbed
