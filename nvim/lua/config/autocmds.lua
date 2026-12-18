@@ -17,6 +17,16 @@ vim.api.nvim_create_autocmd("BufEnter", {
   end,
 })
 
+--- AUTOFORMAT SETTING
+-- local set_autoformat = function(pattern, bool_val)
+--   vim.api.nvim_create_autocmd({ "FileType" }, {
+--     pattern = pattern,
+--     callback = function()
+--       vim.b.autoformat = bool_val
+--     end,
+--   })
+-- end
+
 -- AUTO-RELOAD files that changed on disk (external process, git, formatter, ...)
 -- `autoread` reloads the buffer silently when it has NO unsaved changes.
 -- When the buffer IS modified, nvim shows the W12 prompt (load vs. keep).
@@ -38,12 +48,15 @@ vim.api.nvim_create_autocmd("FileChangedShellPost", {
   end,
 })
 
---- AUTOFORMAT SETTING
--- local set_autoformat = function(pattern, bool_val)
---   vim.api.nvim_create_autocmd({ "FileType" }, {
---     pattern = pattern,
---     callback = function()
---       vim.b.autoformat = bool_val
---     end,
---   })
--- end
+-- RESOLVE SYMLINKS before changing directory for git-aware tools (lazygit, etc.)
+vim.api.nvim_create_autocmd("BufEnter", {
+  pattern = "*",
+  callback = function()
+    local file = vim.fn.expand("%:p")
+    if file == "" then
+      return
+    end
+    local real = vim.fn.resolve(file)
+    vim.cmd.lcd(vim.fn.fnamemodify(real, ":h"))
+  end,
+})
