@@ -16,6 +16,7 @@
         "custom/ip",
     ],
     "modules-right": [
+        "clock",
         "cpu",
         "memory",
         "disk",
@@ -24,7 +25,6 @@
         "pulseaudio",
         "battery",
         "custom/swaync",
-        "clock",
         "tray",
     ],
 
