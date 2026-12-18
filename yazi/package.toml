@@ -1,26 +1,26 @@
 [[plugin.deps]]
 use = "yazi-rs/plugins:smart-enter"
-rev = "1ef5fe0"
+rev = "8fcb469"
 hash = "187cc58ba7ac3befd49c342129e6f1b6"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:piper"
-rev = "1ef5fe0"
+rev = "8fcb469"
 hash = "d1e0499cae5f3aeb628c267616d4b682"
 
 [[plugin.deps]]
 use = "pirafrank/what-size"
-rev = "1cb456f"
-hash = "7699acf73a1079f8a4afef5cec84ce73"
+rev = "777460d"
+hash = "48de5f39b15bbb58d0fd921aad7218b7"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:jump-to-char"
-rev = "1ef5fe0"
+rev = "8fcb469"
 hash = "7a4b4237223aaa94e589d1c01a23542a"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:git"
-rev = "1ef5fe0"
+rev = "8fcb469"
 hash = "347cc6b190eb0c2fd60513cc7ae37412"
 
 [[plugin.deps]]
@@ -30,7 +30,7 @@ hash = "40c20e6c1085d1f45309b9f148bf4f6e"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:full-border"
-rev = "1ef5fe0"
+rev = "8fcb469"
 hash = "17ebde15c4349f90aedbc45984b98db2"
 
 [[plugin.deps]]
@@ -65,8 +65,8 @@ hash = "862ffec0f2a54f4adb067d5dc4d2c223"
 
 [[plugin.deps]]
 use = "MasouShizuka/projects"
-rev = "991501f"
-hash = "6124e6e367675c4e7f0125e509bea41"
+rev = "65357d3"
+hash = "bb6ceda50577c43fee497f204c4116f3"
 
 [[plugin.deps]]
 use = "dedukun/bookmarks"
