@@ -130,13 +130,13 @@ hash = "935888c7be944165017a1fde5cbff7e4"
 
 [[flavor.deps]]
 use = "yazi-rs/flavors:dracula"
-rev = "1183892"
-hash = "40136c9a02e166067a36d9ad618887f2"
+rev = "4c8d706"
+hash = "4879c0dfb12f728c92c09e8749728f6f"
 
 [[flavor.deps]]
 use = "yazi-rs/flavors:catppuccin-frappe"
-rev = "1183892"
-hash = "ab7c71d442d3a9e16331ea0d95ab36a8"
+rev = "4c8d706"
+hash = "7d6e604c6f458f57e5c27d19163203c5"
 
 [[flavor.deps]]
 use = "BennyOe/tokyo-night"
