@@ -62,6 +62,7 @@ return {
 				file("yc", "\u{f07b}  Yazi Config", "~/.config/yazi/yazi.toml"),
 				file("yk", "\u{f07b}  Yazi Keymaps", "~/.config/yazi/keymap.toml"),
 				file("zc", "\u{f120}  Zsh Config", "~/.zshrc"),
+				file("za", "\u{f120}  Zsh Aliases", "~/.zsh_aliases"),
 				{ type = "padding", val = 1 },
 				file("ni", "\u{e62b}  Neovim Init", "~/.config/nvim/init.lua"),
 				file("nk", "\u{e62b}  Neovim Keymaps", "~/.config/nvim/lua/config/keymaps.lua"),
