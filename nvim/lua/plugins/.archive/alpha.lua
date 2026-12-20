@@ -83,6 +83,18 @@ return {
 			return dashboard
 		end,
 		config = function(_, dashboard)
+			-- open the recent files picker once alpha has rendered the dashboard
+			vim.api.nvim_create_autocmd("User", {
+				pattern = "AlphaReady",
+				once = true,
+				callback = function()
+					-- schedule so the picker opens after alpha finished drawing
+					vim.schedule(function()
+						Snacks.picker.recent()
+					end)
+				end,
+			})
+
 			require("alpha").setup(dashboard.config)
 		end,
 	},
